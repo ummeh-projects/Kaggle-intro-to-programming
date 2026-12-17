@@ -8,10 +8,10 @@ Welcome to my repository! This repository contains practice exercise notebooks c
 
 Below is a summary of all the exercise notebooks included in this repository:
 
-1. **Functions & Getting Help** (`exercise-functions (2).ipynb`)
+1. **Functions & Getting Help** (`exercise-functions .ipynb`)
    - Writing custom functions, setting default values, and understanding arguments.
 
-2. **Conditions & Conditional Statements** (`exercise-conditions-and-conditional-statements (1).ipynb`)
+2. **Conditions & Conditional Statements** (`exercise-conditions-and-conditional-statements .ipynb`)
    - Working with boolean logic, `if-elif-else` statements, and decision-making logic.
 
 3. **Data Types** (`exercise-data-types.ipynb`)
